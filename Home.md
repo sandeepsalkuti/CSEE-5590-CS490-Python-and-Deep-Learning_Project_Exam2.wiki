@@ -37,6 +37,7 @@ Approaches & Workflow:
 In this task first read all required libraries and read our data set fetch_20newsgroup which contains 18000 news group posts on 20 topics taking subset as train and test. Tokenizing sentences into words  and Using pad_sequences making their length equal. Now creating our LSTM model with adding some hidden layers and an output layer. Fitting our train data to the created model and calculating accuracy scores before adding embedding layer.  
 
 a)For this task added one embedded layer and some other layers and  built model and fitted train data on new model and calculated accuracy scores which increases score. 
+
 ![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam2/blob/master/Screenshots/task2res-1.JPG)
 
 ![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam2/blob/master/Screenshots/task2res-2.JPG)
